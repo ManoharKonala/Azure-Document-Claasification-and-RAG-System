@@ -1,0 +1,18 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "DocumentIntelligenceEndpoint": "YOUR_DOCUMENT_INTELLIGENCE_ENDPOINT",
+    "DocumentIntelligenceKey": "YOUR_DOCUMENT_INTELLIGENCE_KEY",
+    "CosmosDBConnection": "YOUR_COSMOS_DB_CONNECTION_STRING",
+    "GeminiApiKey": "YOUR_GEMINI_API_KEY",
+    "DocumentClassificationModelId": "YOUR_CLASSIFICATION_MODEL_ID",
+    "StorageConnectionString": "YOUR_AZURE_STORAGE_CONNECTION_STRING",
+    "SearchServiceEndpoint": "YOUR_AZURE_SEARCH_ENDPOINT",
+    "SearchServiceAdminKey": "YOUR_AZURE_SEARCH_ADMIN_KEY"
+  },
+  "Host": {
+    "CORS": "*"
+  }
+}
